@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">App Mobile - 2° Trimestre</string>
+    <string name="input_peso">Informe o seu peso:</string>
+    <string name="titulo_app">App de cálculo de IMC</string>
+    <string name="question_peso">Informe o seu peso (em Kg):</string>
+    <string name="app_title">Cálculo de Índice de Massa Corporal (IMC)</string>
+    <string name="example_peso">Ex: 85.7</string>
+    <string name="peso_title">Peso</string>
+    <string name="altura_title">Altura</string>
+    <string name="example_altura">Ex: 1.78</string>
+    <string name="text_btn">Calcular</string>
+    <string name="classificacao_imc">Classificação</string>
+    <string name="imc">Seu IMC</string>
+    <string name="result_imc">--</string>
+</resources>
